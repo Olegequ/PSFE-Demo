@@ -1,0 +1,69 @@
+{
+  "spec": {
+    "fields": [
+      "u",
+      "v",
+      "p"
+    ],
+    "spacing": [
+      0.010025062752728487,
+      0.010050251256281407
+    ],
+    "lower": [
+      1.0,
+      -2.0,
+      0.6
+    ],
+    "upper": [
+      4.9899749755859375,
+      2.0,
+      1.7999999999999998
+    ],
+    "kernels": [
+      15,
+      9,
+      5
+    ],
+    "width": 128,
+    "depth": 6,
+    "channels": 4,
+    "activation": "prelu",
+    "periodic": false,
+    "max_patch_points": 65536,
+    "learn_closure": true
+  },
+  "grid": {
+    "starts": [
+      1.0,
+      -2.0
+    ],
+    "anchor_shape": [
+      200,
+      200
+    ],
+    "anchor_spacing": [
+      0.020050125505456973,
+      0.020100502512562814
+    ],
+    "periodic": false,
+    "factors": [
+      2,
+      2
+    ]
+  },
+  "frame": 2,
+  "target_time": 0.3,
+  "model_type": "prior_assisted",
+  "time_scale": 0.25,
+  "observed_frame_ids": [
+    1,
+    3
+  ],
+  "support_ids": [
+    0,
+    1,
+    3,
+    4
+  ],
+  "steps": 80
+}
